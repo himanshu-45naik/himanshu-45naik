@@ -14,23 +14,9 @@
 </picture>
 </a>
 
-<a href="https://github.com/himanshu-45naik/research-pal">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/now-dark.svg">
-  <img src="assets/now-light.svg" alt="Now building: research-pal. An assistant that answers questions from research papers. Building the ingestion pipeline first: PDF in, clean typed text out, with a Groq-backed LLM layer.">
-</picture>
-</a>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/projects-dark.svg">
-  <img src="assets/projects-light.svg" alt="Projects: AI Feedback System: Users get an AI reply to their review; admins get summaries and suggested actions. Shared Object: Co-built at an AI Tinkerers hackathon: an agent that flags when two Slack threads decide opposite things. Parchi: A macOS app for notes, to-dos and photos that stay on your desktop. No account. Network Intrusion Detection: XGBoost on 2.8M network flows, served with FastAPI, Prometheus metrics and drift detection. Waste Watch Campus: Campus waste reports where Gemini classifies waste type and severity from photos.">
-</picture>
-
-<sub>[AI Feedback System](https://github.com/himanshu-45naik/ai-feedback-system) &nbsp;·&nbsp; [Shared Object](https://github.com/himanshu-45naik/sharedObj) ([demo](https://www.loom.com/share/9637251a74ee402a849cc18f5008072b)) &nbsp;·&nbsp; [Parchi](https://github.com/himanshu-45naik/parchi) ([download](https://github.com/himanshu-45naik/parchi/releases/latest/download/Parchi.dmg)) &nbsp;·&nbsp; [Network Intrusion Detection](https://github.com/himanshu-45naik/Network-intrusion-detection) ([live](https://nids-api-bibt.onrender.com)) &nbsp;·&nbsp; [Waste Watch Campus](https://github.com/himanshu-45naik/Waste-Watch-Campus)</sub>
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
-  <img src="assets/stack-light.svg" alt="Stack: Languages: Python, TypeScript, SQL, Swift. AI &amp; agents: LangGraph, LangChain, LangSmith, MCP, RAG, Qdrant. Backend: FastAPI, Flask, gRPC, RabbitMQ, Airflow. Data: PostgreSQL, MongoDB, Redis. ML &amp; MLOps: scikit-learn, XGBoost, MLflow, ZenML, Docker.">
+  <img src="assets/stack-light.svg" alt="Stack: Languages: Python, TypeScript, SQL. AI &amp; agents: LangGraph, LangChain, LangSmith, MCP, RAG, Qdrant. Backend: FastAPI, Flask, gRPC, RabbitMQ, Airflow. Data: PostgreSQL, MongoDB, Redis. ML &amp; MLOps: scikit-learn, XGBoost, MLflow, ZenML, Docker.">
 </picture>
 
 <a href="mailto:himanshucnaik45@gmail.com">
